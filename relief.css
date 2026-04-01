@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: navy;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 100px;
+    z-index: 1;
+    top: 0;
+    position: sticky;
+    border-bottom: 3px solid palevioletred;
+}
+header img{
+    width: 80px;
+    height: 80px;
+}
+header h1{
+    font-family: gill sans;
+    font-size: 36px;
+    color: white;
+}
+header div{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}header ul{
+    display: flex;
+    gap: 10px;
+
+}
+header a{
+    text-decoration: none;
+}
+header li{
+    font-family: cochin;
+    font-size: 24px;
+    color: white;
+    list-style-type: none;
+}
+button{
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 5px 10px;
+    font-family: cochin;
+    cursor: pointer;
+}
+button:hover{
+    background-color: blue;
+}
+button:active{
+    background-color: greenyellow;
+}
+a:hover{
+    background-color: red;
+}
+.back-image{
+    background-image: url(/Images/Relief\ building\ 1.jpg);
+    background-repeat: no-repeat;
+    background-position: sticky;
+    background-size: cover;
+    /* width: 100%; */
+    height: 700px;
+    color: navy;
+    font-family: gill sans;
+    font-size: 24px;
+    text-align: center;
+    padding-top: 20px;
+}
+.wel{
+    color: red;
+    font-family: cursive;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.pledge{
+    display: flex;
+    /* gap: 50px; */
+    justify-content: space-around;
+    background-color: rgb(148, 209, 230);
+    width: 1300px;
+    height: 300px;
+    padding-top: 20px;
+    margin-left: 150px;
+    border-radius: 10px;
+}
+.ads img{
+    width: 300px;
+    height: 300px;
+    border: 5px solid navy;
+    border-radius: 30px;
+}
+.ads{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.admin{
+    background-color: navy;
+    color: white;
+    width: 700px;
+    height: 300px;
+    line-height: 40px;
+    font-size: 20px;
+    padding-top: 70px;
+    padding-left: 40px;
+    margin-left: 830px;
+    margin-top: 20px;
+}
+.admin button{
+    background-color: navy;
+    border: 2px solid lightblue;
+}
+.admin button:hover{
+    background-color: lightblue;
+}
+.admin button:active{
+    background-color: greenyellow;
+}
+.clas img{
+    width: 300px;
+    height: 300px;
+    border-radius: 300px;
+}
+.clas p{
+    color: palevioletred;
+    font-family: cochin;
+    font-size: 24px;
+}
+.classroom{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 50px;
+}
+.anime{
+    animation: fadeup 3s infinite;
+}
+@keyframes fadeup{
+    from{
+        opacity: 0;
+        transform: translateY(30px)
+    }
+    to{
+        opacity: 1;
+        transform:translateY(0)
+    }
+}
+.our-school{
+    width: 400px;
+    height: 600px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px;
+}
+.our-school img{
+    width: 400px;
+    height: 300px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.our-school h2{
+    font-family: gill sans mt;
+    color: navy;
+}
+.our-school-sect{
+    display: flex;
+    gap: 20px;
+    margin-left: 100px;
+    /* justify-content: space-around; */
+    margin-top: 15px;
+}
+footer{
+    background-color: aqua;
+    color: white;
+    text-align: center;
+    font-family: cochin;
+    font-size: 20px;
+    height: 30px;
+}
